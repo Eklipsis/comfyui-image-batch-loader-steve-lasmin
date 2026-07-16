@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-image-batch-loader-steve-lasmin"
+description = "A ComfyUI custom node that loads images sequentially from a folder, cycling back to the first image when reaching the end. Outputs the loaded image along with its width and height as strings."
+version = "1.0.0"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/stevelasmin/comfyui-image-batch-loader-steve-lasmin"
+
+[tool.comfy]
+PublisherId = "stevelasmin"
+DisplayName = "Image Batch Loader by Steve Lasmin"
+Icon = ""
