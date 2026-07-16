@@ -9,6 +9,6 @@ dependencies = []
 Repository = "https://github.com/stevelasmin/comfyui-image-batch-loader-steve-lasmin"
 
 [tool.comfy]
-PublisherId = "stevelasmin"
+PublisherId = "stevelasmin4real"
 DisplayName = "Image Batch Loader by Steve Lasmin"
 Icon = ""
