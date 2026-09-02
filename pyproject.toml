@@ -6,7 +6,7 @@ license = {file = "LICENSE"}
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/stevelasmin/comfyui-image-batch-loader-steve-lasmin"
+Repository = "https://github.com/Eklipsis/comfyui-image-batch-loader-steve-lasmin"
 
 [tool.comfy]
 PublisherId = "stevelasmin4real"
