@@ -27,7 +27,7 @@ A ComfyUI custom node that loads images sequentially from a folder, cycling back
 1. Download or clone this repository into `ComfyUI/custom_nodes/`:
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/stevelasmin/comfyui-image-batch-loader-steve-lasmin.git
+   git clone https://github.com/Eklipsis/comfyui-image-batch-loader-steve-lasmin.git
    ```
 2. Restart ComfyUI.
 
